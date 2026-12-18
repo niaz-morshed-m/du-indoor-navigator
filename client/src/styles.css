@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #193b33;
+  background: #f7f6ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid #b17b27; outline-offset: 4px; }
+.shell { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+.site-header { background: #fffef9; border-bottom: 1px solid #dce2d7; padding: 15px 0; }
+.brand { font-weight: 750; letter-spacing: -.045em; font-size: 1.1rem; }
+.brand-mark { width: 39px; flex: 0 0 39px; }
+nav { font-size: .9rem; font-weight: 600; color: #496258; }
+nav a:hover, .nav-home { color: #17473e; }
+.hero { padding: 48px 0; }
+.eyebrow, .small-label { font-size: .7rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
+.eyebrow { color: #456b59; display: flex; align-items: center; gap: 9px; }
+.eyebrow span { width: 22px; height: 2px; background: #b88739; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.65rem, 6vw, 4.8rem); line-height: 1.04; letter-spacing: -.055em; font-weight: 500; margin: 20px 0; max-width: 650px; }
+.intro, .about-section p { color: #52665a; line-height: 1.7; font-size: 1rem; max-width: 530px; }
+.primary-link { display: inline-flex; align-items: center; gap: 18px; margin-top: 24px; background: #17473e; color: #fffef9; padding: 13px 19px; border-radius: 8px; font-weight: 650; }
+.primary-link:hover { background: #245b4e; }
+.map-card { border: 1px solid #cbd8cb; border-radius: 18px; background: #fffef9; overflow: hidden; box-shadow: 0 12px 30px #264b3610; }
+.map-heading { padding: 20px; }
+.small-label { color: #60796a; }
+.map-heading h2 { font-size: 1.45rem; font-weight: 700; letter-spacing: -.04em; margin-top: 4px; }
+.floor-badge { border: 1px solid #d3dfd1; background: #edf3e9; color: #365c46; border-radius: 20px; padding: 5px 10px; font-size: .75rem; font-weight: 650; white-space: nowrap; }
+.map-art { background: #e8efe3; border-block: 1px solid #d4dfd1; }
+.floor-plan { display: block; width: 100%; height: auto; }
+.map-caption { padding: 14px 18px; color: #52665a; font-size: .75rem; }
+.about-section { border-top: 1px solid #d5ded1; padding: 32px 0; }
+.about-section h2 { font-family: Georgia, serif; font-size: 2rem; letter-spacing: -.04em; margin: 8px 0; }
+.status { display: inline-flex; align-items: center; gap: 8px; font-size: .8rem; font-weight: 600; color: #52665a; margin-top: 16px; }
+.status-dot { width: 9px; height: 9px; border-radius: 50%; background: #a38b56; }
+.status-dot.online { background: #3b8056; }
+.status-dot.offline { background: #a85b43; }
+.footer { color: #68766b; border-top: 1px solid #d5ded1; padding: 20px 0; font-size: .8rem; }
+@media (min-width: 1024px) {
+  .hero { padding: 80px 0; }
+  .shell { width: min(1120px, calc(100% - 80px)); }
+}
+@media (max-width: 420px) {
+  .brand { font-size: .95rem; gap: 7px; }
+  .brand-mark { width: 32px; flex-basis: 32px; }
+  nav { gap: 10px; font-size: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

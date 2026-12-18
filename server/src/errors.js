@@ -12,7 +12,11 @@ export function notFound(req, res, next) {
 export function errorHandler(error, req, res, next) {
   if (res.headersSent) return next(error);
   if (error.code === 11000) {
-    return res.status(409).json({ error: 'An account with this email already exists.' });
+    const keys = Object.keys(error.keyPattern || error.keyValue || {});
+    const message = keys.includes('email') ? 'An account with this email already exists.'
+      : keys.includes('number') ? 'This floor number already exists in the building.'
+        : 'A building with this name already exists.';
+    return res.status(409).json({ error: message });
   }
   if (error.type === 'entity.parse.failed') {
     return res.status(400).json({ error: 'Invalid JSON body.' });
